@@ -1,4 +1,5 @@
 mod calculator;
+pub mod ed448;
 mod guess;
 mod todo;
 fn main() {

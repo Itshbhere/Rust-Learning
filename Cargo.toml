@@ -4,4 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+ed448-goldilocks = "0.9.0"
+ed448-rust = "0.1.1"
+hex = "0.4.3"
 rand = "0.8.5"
+rand_chacha = "0.10.0"
+rand_core = "0.10.0"
+sha3 = "0.11.0"
+subtle = "2.6.1"
+zeroize = "1.8.2"
